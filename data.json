@@ -1,0 +1,12 @@
+[
+  {
+    "name": "قنوات جزائرية",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/dz.m3u",
+    "logo": "https://flagcdn.com/w320/dz.png"
+  },
+  {
+    "name": "قنوات عالمية",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/index.m3u",
+    "logo": "https://flagcdn.com/w320/world.png"
+  }
+]
